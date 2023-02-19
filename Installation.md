@@ -1,0 +1,29 @@
+# Scripts files and dependencies
+**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+
+Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’seekbar.js’ (configuration via menus)  or 'seekbar_options.js' (configuration via panel) into a SMP panel within foobar.
+
+* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
+* For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
+* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts˙..’
+
+## Note on upgraded portable installations
+If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it, where they should reside (instead of the root of foobar2000 installation
+path). If you don’t move all the configuration folders/files, then, on startup, default values will be used for things not found, probably ”losing” the theme or other customization. You may ”fix” it later moving the missing files which still reside in the root. May take some tries to do them all.
+
+* Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
+* Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
+
+## Portable installations tip
+When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
+
+## Multiple panels
+Multiple panels (toolbars) are allowed without any special requisite (although not recommended for performance reasons). Note all panels will use by default the same data files.
+
+## Updating from older script versions
+There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
+
+## Nightly versions
+it's possible to download the more recent version directly from the repository, instead of the releases page. In such case it's possible that some changes are not fully tested; the list of "unreleased" changes is always shown -and updated- at the [changelog](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP/blob/main/CHANGELOG.md). The installation instructions are the same than the other cases. To download the current repository, look below:
+
+![image](https://user-images.githubusercontent.com/83307074/212145898-407646da-237b-4dae-b8c5-59e7e13f3751.png)
