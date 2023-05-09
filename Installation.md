@@ -1,4 +1,10 @@
-# Scripts files and dependencies
+# As package (recommended)
+**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+
+Download the package zip file at the releases page, and import the file 'as is' using the package manager at the Spider Monkey Panel Configuration window. Click ok, and once all the windows are closed installation is done. **Note in case popups are shown, these must be closed before closing the Spider Monkey related windows.**
+![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
+
+# Scripts files and dependencies (non-supported method)
 **Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
 
 Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’seekbar.js’ (configuration via menus)  or 'seekbar_options.js' (configuration via panel) into a SMP panel within foobar.
@@ -14,7 +20,7 @@ path). If you don’t move all the configuration folders/files, then, on startup
 * Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
 * Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
 
-## Multiple panels
+# Multiple panels
 Multiple panels are not allowed.
 
 ## Updating from older script versions
