@@ -7,4 +7,4 @@ The package will be create in a subfolder, named according to the script, at '.\
 
 ![image](https://user-images.githubusercontent.com/83307074/236963078-2cd4ab6e-0c34-426d-a7f7-86e33da25a11.png)
 
-The script works on any system -with CMD/Batch support- from Windows Vista onward. It should work fine on Wine too.
+The '.bat' script works on any system -with CMD/Batch support- from Windows Vista onward. It should work fine on Wine too.
