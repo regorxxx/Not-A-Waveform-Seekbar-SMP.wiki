@@ -14,16 +14,13 @@ path). If you don’t move all the configuration folders/files, then, on startup
 * Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
 * Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
 
-## Portable installations tip
-When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations.
-
 ## Multiple panels
-Multiple panels (toolbars) are allowed without any special requisite (although not recommended for performance reasons). Note all panels will use by default the same data files.
+Multiple panels are not allowed.
 
 ## Updating from older script versions
 There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
 
-## Nightly versions
+# Nightly versions
 it's possible to download the more recent version directly from the repository, instead of the releases page. In such case it's possible that some changes are not fully tested; the list of "unreleased" changes is always shown -and updated- at the [changelog](https://github.com/regorxxx/Not-A-Waveform-Seekbar-SMP/blob/main/CHANGELOG.md). The installation instructions are the same than the other cases. To download the current repository, look below:
 
 ![image](https://user-images.githubusercontent.com/83307074/212145898-407646da-237b-4dae-b8c5-59e7e13f3751.png)
