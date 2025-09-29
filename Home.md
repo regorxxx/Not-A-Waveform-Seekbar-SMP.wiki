@@ -2,4 +2,4 @@ Welcome to the Not-A-Waveform-Seekbar-SMP wiki!
 
 This is a basic work-in-progress wiki which will be expanded with more advanced uses of the script from time to time. Currently the basic steps of installation can be found at the index.
 
-For further support, please use the [Issues tracker](../../issues) or [Hydrogenaudio forum](https://hydrogenaudio.org/index.php/topic,124385.0.html).
+For further support, please use the [Issues tracker](../issues) or [Hydrogenaudio forum](https://hydrogenaudio.org/index.php/topic,124385.0.html).
