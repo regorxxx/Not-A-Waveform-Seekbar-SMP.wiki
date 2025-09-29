@@ -1,9 +1,11 @@
 # Download
-[Audiowaveform](https://github.com/bbc/audiowaveform) is the preferred binary by default. In case FFprobe is desired, it may be downloaded [here](https://ffmpeg.org/download.html).
+[Audiowaveform](https://github.com/bbc/audiowaveform) is the preferred binary by default. In case FFprobe is desired, it may be downloaded [here](https://github.com/regorxxx/foobar2000-assets/tree/main/binaries).
 
 # Install
-* On x64 systems: Copy 'ffprobe.exe' to '[SCRIPTS FOLDER]\helpers-external\ffprobe\ffprobe.exe'.
-* On x32 systems: Copy 'ffprobe.exe' to '[SCRIPTS FOLDER]\helpers-external\ffprobe\ffprobe_32.exe'.
+Download and unzip '_binaries_xNN.zip' to your foobar2000 profile folder, so it puts everything into '[PROFILE FOLDER]\binaries'. It should look like this:
+* On x64 systems: executable at '[PROFILE FOLDER]\binaries\ffprobe\ffprobe.exe'
+* On x86 systems: executable at '[PROFILE FOLDER]\binaries\ffprobe\ffprobe_32.exe'
+
 
 Unix-like systems, using wine, will probably require to use the 32 bit executable.
 
