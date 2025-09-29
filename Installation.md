@@ -50,6 +50,8 @@ Multiple scripts may share some files (specially helpers) so overwrite if asked 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
+**To use ffprobe, check this [section](./FFprobe-usage)**
+
 **Additionally, some fonts are required on the system**: Font Awesome (v4.7.0 or greater), Arial Unicode MS, Segoe UI and Tahoma.
 
 They can be found [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Fonts). Install them by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights).
