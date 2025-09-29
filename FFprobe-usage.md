@@ -10,7 +10,7 @@ Download '_binaries_x[architecture].zip', depending on your OS architecture (x86
 Unix-like systems, using wine, will probably require to use the 32 bit executable.
 
 # Script settings
-Using the configuration menu or panel, set the binary type to 'ffprobe'.
+Using the configuration menu, set the binary type to 'ffprobe'.
 
 From now on, any new track will be analyzed using it (previously analyzed tracks will be required to be re-analyzed).
 
