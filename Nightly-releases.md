@@ -2,6 +2,6 @@ It's possible to download the more recent version directly from the repository, 
 
 The installation instructions are the same than the other cases:
 
-- **Download an automatic package [built from GitHub](../?tab=readme-ov-file#nightly-releases) (using the latest commit). - recommended -**
+- **Download an automatic package [built from GitHub](../?tab=readme-ov-file#nightly-releases) (using the latest commit).
 - If necessary, unzip the downloaded file (possibly named 'file.zip') until you get a file named like 'XXX-SMP-X-X-X-package.zip'.
 - Install the package file following the [installation instructions](./Installation)
