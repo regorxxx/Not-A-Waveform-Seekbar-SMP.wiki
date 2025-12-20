@@ -25,7 +25,9 @@ After a panel has been added to the current UI, it must be configured to load th
 
 # Scripts files and dependencies
 ## As package (recommended)
-Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
+Download the package zip file at the releases or nightly page (*), and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
+
+(*) Note the nightly link may require to unzip the file first. Check the package is named like 'XXX-SMP-X-X-X-package.zip'.
 
 ![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/6634296c-f36d-41c8-839e-c3d8e6909fb3)
 
@@ -34,18 +36,6 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
 Close all these SMP/JSplitter windows and follow the instructions at the UI.
-
-## As script file (not recommended)
-Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
-
-* For standard installations: `C:\Users\yourUser\AppData\Roaming\foobar2000\xxx-scripts\...`
-* For portable installations >= 1.6: `.\foobar2000\profile\xxx-scripts\...`
-
-If there is no such path, create the required folder and copy the files there. 
-
-Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**not_a_waveform_seekbar.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration).
-
-![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 ## Dependencies
 **To use ffprobe, check this [section](./FFprobe-usage)**
@@ -63,7 +53,7 @@ When the script finds it’s being loaded within a portable installation, it wil
 If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it (ask for support at the forum in this case).
 
 # Multiple panels
-Multiple panels are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing). Some features may require every panel to have different names, it will be warned via popups.
+Multiple panels are allowed to show different visualization presets but analysis processing should only be enabled on a single panel.
 
 # Updating from older script versions
 There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
